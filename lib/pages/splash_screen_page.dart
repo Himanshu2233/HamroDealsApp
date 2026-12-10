@@ -14,9 +14,9 @@ class _SplashScreenPageState extends State<SplashScreenPage> {
     super.initState();
     Future.delayed(const Duration(seconds: 3), () {
       if (!mounted) return;
-      Navigator.of(
-        context,
-      ).pushReplacement(MaterialPageRoute(builder: (_) => const WelcomePage()));
+      Navigator.of(context).pushReplacement(
+        MaterialPageRoute(builder: (context) => const WelcomePage()),
+      );
     });
   }
 

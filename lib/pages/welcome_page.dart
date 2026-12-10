@@ -1,3 +1,4 @@
+import 'package:hamro_deals/pages/home_page.dart';
 import 'package:hamro_deals/pages/login_page.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -197,7 +198,13 @@ class WelcomePage extends StatelessWidget {
                     SizedBox(
                       height: 56,
                       child: TextButton(
-                        onPressed: () {},
+                        onPressed: () {
+                          Navigator.of(context).push(
+                            MaterialPageRoute(
+                              builder: (context) => const HomePage(),
+                            ),
+                          );
+                        },
                         style: TextButton.styleFrom(
                           foregroundColor: _muted,
                           textStyle: const TextStyle(
