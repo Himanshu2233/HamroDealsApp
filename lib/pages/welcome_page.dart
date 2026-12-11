@@ -1,5 +1,6 @@
 import 'package:hamro_deals/pages/home_page.dart';
 import 'package:hamro_deals/pages/login_page.dart';
+import 'package:hamro_deals/pages/sign_up_page.dart';
 import 'package:material_ui/material_ui.dart';
 
 class WelcomePage extends StatelessWidget {
@@ -143,7 +144,13 @@ class WelcomePage extends StatelessWidget {
                     SizedBox(
                       height: 48,
                       child: FilledButton(
-                        onPressed: () {},
+                        onPressed: () {
+                          Navigator.of(context).push(
+                            MaterialPageRoute<void>(
+                              builder: (_) => const SignUpPage(),
+                            ),
+                          );
+                        },
                         style: FilledButton.styleFrom(
                           backgroundColor: _blue,
                           foregroundColor: Colors.white,

@@ -5,10 +5,12 @@ class AppPrimaryButton extends StatelessWidget {
     super.key,
     required this.label,
     required this.onPressed,
+    this.trailing,
   });
 
   final String label;
   final VoidCallback? onPressed;
+  final Widget? trailing;
 
   static const _blue = Color(0xFF2563EB);
 
@@ -24,9 +26,15 @@ class AppPrimaryButton extends StatelessWidget {
           elevation: 0,
           shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(8)),
         ),
-        child: Text(
-          label,
-          style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w600),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Text(
+              label,
+              style: const TextStyle(fontSize: 14, fontWeight: FontWeight.w600),
+            ),
+            if (trailing != null) ...[const SizedBox(width: 10), trailing!],
+          ],
         ),
       ),
     );
