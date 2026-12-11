@@ -33,7 +33,7 @@ class _SignUpPageState extends State<SignUpPage> {
                 padding: const EdgeInsets.symmetric(horizontal: 20),
                 child: Row(
                   children: [
-                    SvgPicture.asset('assets/images/login_brand_mark.svg'),
+                    SvgPicture.asset('assets/icons/login_brand_mark.svg'),
                     const SizedBox(width: 7),
                     const Text.rich(
                       TextSpan(
@@ -82,7 +82,7 @@ class _SignUpPageState extends State<SignUpPage> {
                               mainAxisSize: MainAxisSize.min,
                               children: [
                                 SvgPicture.asset(
-                                  'assets/images/login_arrow_left.svg',
+                                  'assets/icons/login_arrow_left.svg',
                                 ),
                                 const SizedBox(width: 8),
                                 const Text(
@@ -149,7 +149,7 @@ class _SignUpPageState extends State<SignUpPage> {
                                 });
                               },
                               icon: SvgPicture.asset(
-                                'assets/images/login_eye.svg',
+                                'assets/icons/login_eye.svg',
                               ),
                             ),
                           ),
@@ -236,7 +236,7 @@ class _SignUpPageState extends State<SignUpPage> {
                               crossAxisAlignment: CrossAxisAlignment.start,
                               children: [
                                 SvgPicture.asset(
-                                  'assets/images/signup_lock.svg',
+                                  'assets/icons/signup_lock.svg',
                                 ),
                                 const SizedBox(width: 9),
                                 const Expanded(
