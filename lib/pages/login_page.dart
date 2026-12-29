@@ -1,5 +1,7 @@
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:hamro_deals/pages/sign_up_page.dart';
+import 'package:hamro_deals/theme/theme_data.dart';
+import 'package:hamro_deals/widgets/app_brand_header.dart';
 import 'package:hamro_deals/widgets/app_primary_button_widget.dart';
 import 'package:hamro_deals/widgets/app_text_field_widget.dart';
 import 'package:hamro_deals/widgets/form_validators.dart';
@@ -13,10 +15,10 @@ class LoginPage extends StatefulWidget {
 }
 
 class _LoginPageState extends State<LoginPage> {
-  static const _navy = Color(0xFF13233B);
-  static const _blue = Color(0xFF2563EB);
-  static const _muted = Color(0xFF637187);
-  static const _placeholder = Color(0xFF8994A6);
+  static const _navy = AppTheme.navy;
+  static const _blue = AppTheme.blue;
+  static const _muted = AppTheme.muted;
+  static const _placeholder = AppTheme.placeholder;
 
   bool _obscurePassword = true;
   final _formKey = GlobalKey<FormState>();
@@ -24,38 +26,10 @@ class _LoginPageState extends State<LoginPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.white,
       body: SafeArea(
         child: Column(
           children: [
-            SizedBox(
-              height: 58,
-              child: Padding(
-                padding: const EdgeInsets.symmetric(horizontal: 20),
-                child: Row(
-                  children: [
-                    SvgPicture.asset('assets/icons/login_brand_mark.svg'),
-                    const SizedBox(width: 7),
-                    const Text.rich(
-                      TextSpan(
-                        text: 'Hamro',
-                        children: [
-                          TextSpan(
-                            text: 'Deal',
-                            style: TextStyle(color: _blue),
-                          ),
-                        ],
-                      ),
-                      style: TextStyle(
-                        color: _navy,
-                        fontSize: 23,
-                        fontWeight: FontWeight.w400,
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-            ),
+            const AppBrandHeader(),
             Expanded(
               child: SingleChildScrollView(
                 padding: const EdgeInsets.fromLTRB(20, 4, 20, 24),

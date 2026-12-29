@@ -1,4 +1,4 @@
-import 'package:hamro_deals/pages/onboarding_page_layout.dart';
+import 'package:hamro_deals/widgets/onboarding_page_layout.dart';
 import 'package:hamro_deals/utils/onboarding_flow.dart';
 import 'package:material_ui/material_ui.dart';
 

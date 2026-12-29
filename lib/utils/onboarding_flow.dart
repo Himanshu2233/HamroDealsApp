@@ -9,6 +9,13 @@ Future<bool> hasCompletedOnboarding() async {
   return preferences.getBool(onboardingCompletedPreferenceKey) ?? false;
 }
 
+
+// for resetting onboarding 
+Future<void> resetOnboardingPreference() async {
+  final preferences = await SharedPreferences.getInstance();
+  await preferences.remove(onboardingCompletedPreferenceKey);
+}
+
 Future<void> completeOnboarding(BuildContext context) async {
   try {
     final preferences = await SharedPreferences.getInstance();
