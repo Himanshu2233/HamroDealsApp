@@ -1,20 +1,19 @@
-import 'package:hamro_deals/pages/home_page.dart';
+import 'package:hamro_deals/pages/dashboard_page.dart';
 import 'package:hamro_deals/pages/login_page.dart';
 import 'package:hamro_deals/pages/sign_up_page.dart';
+import 'package:hamro_deals/theme/theme_data.dart';
 import 'package:material_ui/material_ui.dart';
 
 class WelcomePage extends StatelessWidget {
   const WelcomePage({super.key});
 
-  static const _navy = Color(0xFF13233B);
-  static const _blue = Color(0xFF2563EB);
-  static const _muted = Color(0xFF637187);
-  static const _border = Color(0xFFE4E9F0);
+  static const _navy = AppTheme.navy;
+  static const _blue = AppTheme.blue;
+  static const _muted = AppTheme.muted;
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.white,
       body: SafeArea(
         child: Column(
           children: [
@@ -151,14 +150,6 @@ class WelcomePage extends StatelessWidget {
                             ),
                           );
                         },
-                        style: FilledButton.styleFrom(
-                          backgroundColor: _blue,
-                          foregroundColor: Colors.white,
-                          elevation: 0,
-                          shape: RoundedRectangleBorder(
-                            borderRadius: BorderRadius.circular(8),
-                          ),
-                        ),
                         child: const Row(
                           mainAxisAlignment: MainAxisAlignment.center,
                           children: [
@@ -186,13 +177,6 @@ class WelcomePage extends StatelessWidget {
                             ),
                           );
                         },
-                        style: OutlinedButton.styleFrom(
-                          foregroundColor: _blue,
-                          side: const BorderSide(color: _border),
-                          shape: RoundedRectangleBorder(
-                            borderRadius: BorderRadius.circular(8),
-                          ),
-                        ),
                         child: const Text(
                           'Sign in',
                           style: TextStyle(
@@ -208,7 +192,7 @@ class WelcomePage extends StatelessWidget {
                         onPressed: () {
                           Navigator.of(context).push(
                             MaterialPageRoute(
-                              builder: (context) => const HomePage(),
+                              builder: (context) => const DashboardPage(),
                             ),
                           );
                         },
@@ -230,7 +214,7 @@ class WelcomePage extends StatelessWidget {
               padding: EdgeInsets.fromLTRB(20, 20, 20, 8),
               child: Text(
                 '© 2026 HamroDeal. Made for Nepal.',
-                style: TextStyle(color: Color(0xFF8994A6), fontSize: 11),
+                style: TextStyle(color: AppTheme.placeholder, fontSize: 11),
               ),
             ),
           ],

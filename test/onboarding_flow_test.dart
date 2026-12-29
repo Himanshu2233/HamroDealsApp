@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:hamro_deals/app.dart';
-import 'package:hamro_deals/pages/home_page.dart';
+import 'package:hamro_deals/pages/dashboard_page.dart';
 import 'package:hamro_deals/pages/login_page.dart';
 import 'package:hamro_deals/pages/sign_up_page.dart';
 import 'package:hamro_deals/pages/welcome_page.dart';
@@ -75,6 +75,6 @@ void main() {
     await tester.pumpAndSettle();
     await tester.tap(find.text('Browse as a guest'));
     await tester.pumpAndSettle();
-    expect(find.byType(HomePage), findsOneWidget);
+    expect(find.byType(DashboardPage), findsOneWidget);
   });
 }

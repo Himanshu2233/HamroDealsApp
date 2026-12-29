@@ -22,6 +22,7 @@ class _SplashScreenPageState extends State<SplashScreenPage> {
   Future<void> _openInitialPage() async {
     if (!mounted) return;
     try {
+      // await resetOnboardingPreference(); // Temporary: remove after testing
       final onboardingComplete = await hasCompletedOnboarding();
       if (!mounted) return;
       Navigator.of(context).pushReplacement(
